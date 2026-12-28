@@ -107,13 +107,15 @@ How to use it:
 
 This plugin extracts design data; it does not automatically guarantee a complete spec document. The Clipboard Bridge tooling can run pasted JavaScript with Figma access, so review the code before running it.
 
-## Review status (18 December 2026)
+## Review status (updated 28 December 2026)
 
 - The six additional plugins (18 December 2026) were chosen because their original repos are popular (wshobson/agents about 43.9K stars, Owl-Listener/designer-skills about 3.7K), MIT-licensed, and contain only text instructions with no hooks, scripts or MCP servers.
 - The copied plugin files match the upstream commits (blob SHAs verified).
 - The marketplace and all Claude Code plugin manifests in this repo pass `claude plugin validate`.
 - The UI/UX Pro Max design system script runs successfully with Python 3.14.
-- Not yet tested: installation through `/plugin install`, the Figma connection, and Figma Superpowers inside Figma.
+- All 16 Claude Code plugins install successfully from this GitHub repo (tested on Windows 11 with the `claude plugin install` command).
+- One skill from each of the 15 plugins included in this repo was run in a new Claude Code session and returned a relevant result. The other skills were not run individually.
+- Not yet tested: the Figma connection, Figma Superpowers inside Figma, and use in other AI tools.
 
 ## Sources
 
