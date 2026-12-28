@@ -33,7 +33,7 @@ The official Figma plugin files are not copied here because the original repo ha
 Register this repo once:
 
 ```
-/plugin marketplace add haziq1121/tool-plugin
+/plugin marketplace add LongMotive-m/tool-plugin
 ```
 
 Then install the plugins you need:
